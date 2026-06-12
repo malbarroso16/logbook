@@ -11,7 +11,7 @@ build/
 venv/
 *.sqlite3
 media/
-reports/
+/reports/
 .mypy_cache/
 .pytest_cache/
 .ruff_cache/
